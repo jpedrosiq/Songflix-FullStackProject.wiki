@@ -16,7 +16,7 @@
                        year: 2005,
                        creatorId: 12,
                        title: "How I Met your Mother",
-                       ratings: "PG-14"
+                       ratings: "TV-14"
                         }
                       },
             castings: {
