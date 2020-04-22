@@ -7,7 +7,7 @@
                        year: 2009,
                        directorId: 3,
                        title: "The Proposal",
-                       ratings: "PG-13"
+                       rating: "PG-13"
                        }
                     },
             tv_shows: {
@@ -16,7 +16,7 @@
                        year: 2005,
                        creatorId: 12,
                        title: "How I Met your Mother",
-                       ratings: "TV-14"
+                       rating: "TV-14"
                         }
                       },
             castings: {
