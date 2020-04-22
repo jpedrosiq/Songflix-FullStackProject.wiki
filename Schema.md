@@ -61,7 +61,8 @@ number   | integer| Not null
 column name  |    data type    | details
 -------------|-----------------|----------
 id           | integer         | Not null, primary key
-
+type         | string          | Not null
+ 
 * **likes**
 
 column name  |    data type    | details
