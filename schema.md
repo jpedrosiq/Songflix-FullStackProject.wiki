@@ -63,13 +63,6 @@ column name  |    data type    | details
 id           | integer         | Not null, primary key
 type         | string          | Not null
  
-* **likes**
-
-column name  |    data type    | details
--------------|-----------------|----------
-id           | integer         | Not null, primary key
-movies_id    | integer| optional, foreign_key, unique true
-tv_show_id   | integer| optional, foreign_key, unique true
 
 * **my_lists**
 
@@ -79,14 +72,6 @@ id           | integer         | Not null, primary key
 user_id    | integer| foreign_key, unique true
 
 * **users**
-
-column name | data type | details
-------------|-----------|-------------
-id | integer | not null, primary
-name | string | not null
-account_id | integer| foreign_key, unique true, indexed
-
-* **accounts**
 
 column name  |    data type    | details
 -------------|-----------------|----------
