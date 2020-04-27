@@ -1,4 +1,4 @@
-Welcome to the Netflix-Clone-Project wiki!
+Welcome to SongFlix wiki!
 # SongFlix Design Documents
 
 SongFlix Live
