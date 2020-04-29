@@ -6,6 +6,8 @@
                        id: 1,
                        year: 2009,
                        title: "Little Lion Man",
+                       genre_id: 2,
+                       artist_id: 5
                        }
                     },
              artists: {
