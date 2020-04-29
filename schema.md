@@ -4,16 +4,9 @@ column name  |    data type    | details
 -------------|-----------------|----------
 id           | integer         | Not null, primary key
 genres_id    | integer| Not null, foreign_key, unique true, indexed
-year   | integer| Not null
-title   | integer| Not null
-
-* **artist_videos**
-
-column name | data type | details
-------------|-----------|-------------
-id | integer | not null, primary key
-video_id| integer | not null, foreign key, unique true
-artist_id | integer| not null, foreign key, unique true
+artist_id    | integer | not null, foreign_key, unique true, indexed
+year   | integer | Not null
+title   | string | Not null
 
 * **artists**
 
@@ -29,13 +22,14 @@ column name  |    data type    | details
 id           | integer         | Not null, primary key
 type         | string          | Not null
 
+
  
-* **my_lists**
+* **my_list_items**
 
 column name  |    data type    | details
 -------------|-----------------|----------
 id           | integer         | Not null, primary key
-user_id    | integer| foreign_key, unique true
+user_id    | integer| Not null, foreign_key, unique true
 video_id  | integer | Not null, foreign_key, unique true
 
 * **users**
