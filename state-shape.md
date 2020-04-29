@@ -1,83 +1,35 @@
 ```
 {
 	entities: {
-            movies: {
+            videos: {
                    1: {
                        id: 1,
                        year: 2009,
-                       directorId: 3,
-                       title: "The Proposal",
-                       rating: "PG-13"
+                       title: "Little Lion Man",
                        }
                     },
-            tv_shows: {
-                    4: {
-                       id: 4,
-                       year: 2005,
-                       creatorId: 12,
-                       title: "How I Met your Mother",
-                       rating: "TV-14"
-                        }
-                      },
-            castings: {
-                    8: {
-                       id: 8,
-                       movieId: 1,
-                       actorId: 5,
-                        }
-                      },
-             actors: {
+             artists: {
                     5: {
                        id: 5,
-                       name: "Sandra Bullock"
+                       name: "Mumford and Sons"
                         },
-                    3: {
-                       id: 3,
-                       name: "Anne Fletcher"
-                        }
-                      },
-             episodes: {
-                    10: {
-                       id: 10,
-                       seasonsId: 2,
-                       title: "Single Stamina",
-                        }
-                      },
-             seasons: {
-                    2: {
-                       id: 2,
-                       tvShowId: 4,
-                        }
-                      },
              genres: {
                     2: {
                        id: 2,
-                       type: "comedy"
+                       type: "indie"
                         }
                       },
-             likes: {
-                    7: {
-                       likerId: 7,
-                       movieId: 1,
-                       tvShowId: 4
-                        }
-                      },
-             myLists: {
-                    7: {
-                       userId: 7
+             myListItems: {
+                    3: {
+                       id: 3,
+                       userId: 7,
+                       videoId: 1
                         }
                       },
              users: {
                     7: {
                        id: 7,
-                       name: "John Smith",
-                       accountId: 10
-                        }
-                      },
-             accounts: {
-                    10: {
-                       id: 10,
-                       email: "john_smith@gmail.com"
+                       email: 'johnsmith@gmail.com'
                         }
                       },
 	},
