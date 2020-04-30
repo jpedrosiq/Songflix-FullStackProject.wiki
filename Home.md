@@ -1,7 +1,7 @@
 Welcome to SongFlix wiki!
 # SongFlix Design Documents
 
-SongFlix Live
+[SongFlix Live](https://songflix.herokuapp.com/)
 * [MVP List](https://github.com/jpedrosiq/Netflix-Clone-Project/wiki/mvp-list)
 * [Schema](https://github.com/jpedrosiq/Netflix-Clone-Project/wiki/schema)
 * [Sample State](https://github.com/jpedrosiq/Netflix-Clone-Project/wiki/state-shape)
